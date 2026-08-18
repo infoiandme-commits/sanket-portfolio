@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanket Shinde — Graphics, UI/UX Designer & Video Editor</title>
+<meta name="description" content="Sanket Shinde — Graphics, UI/UX Designer and Video Editor based in Pune. Branding, UI/UX, social media, motion graphics and print design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<svg class="noise" width="100%" height="100%">
+  <filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
+</svg>
+
+<!-- scroll progress ring -->
+<div class="progress-ring" id="progressRing">
+  <svg width="56" height="56" viewBox="0 0 56 56">
+    <circle class="pr-track" cx="28" cy="28" r="24"/>
+    <circle class="pr-fill" id="prFill" cx="28" cy="28" r="24"/>
+  </svg>
+  <span id="prLabel">TOP</span>
+</div>
+
+<header>
+  <div class="container nav-row">
+    <div class="logo-mark"><div class="badge">SG</div>SANKET GRAPHICS</div>
+    <nav class="links">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="magnetic"><a href="#contact" class="nav-cta"><span class="dot"></span> Open to work</a></div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="mesh-bg"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow reveal">Graphics, UI/UX Designer &amp; Video Editor — Pune, IN</div>
+      <h1 class="hero-title">
+        <span class="scramble" data-text="BRAND.">BRAND.</span><br>
+        <span class="scramble accent" data-text="INTERFACE.">INTERFACE.</span><br>
+        <span class="scramble" data-text="MOTION.">MOTION.</span>
+      </h1>
+      <p class="hero-desc reveal">Sanket Shinde — four years turning briefs into brand systems, product interfaces and edited motion that actually ship.</p>
+
+      <div class="hero-cta-row reveal">
+        <div class="magnetic"><a href="#work" class="btn">View Work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a></div>
+        <div class="magnetic"><a href="#contact" class="btn ghost">Say Hello</a></div>
+      </div>
+
+      <div class="keyword-rotator reveal">
+        Currently shipping —
+        <div class="kw-track" id="kwTrack">
+          <div>Branding</div><div>UI / UX Design</div><div>Motion Graphics</div><div>Social Media</div><div>Dashboards</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art-wrap reveal">
+      <div class="hero-art-frame">
+        <img src="images/hero-art.jpg" alt="Sanket Shinde portfolio cover art">
+      </div>
+      <div class="orbit-tag t1">UI/UX</div>
+      <div class="orbit-tag t2">Branding</div>
+      <div class="orbit-tag t3">Motion</div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator"><div class="scroll-line"></div> SCROLL</div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span><i></i>Branding</span><span><i></i>UI / UX Design</span><span><i></i>Wireframing</span><span><i></i>Social Media Design</span><span><i></i>Motion Graphics</span><span><i></i>Dashboard Design</span>
+    <span><i></i>Branding</span><span><i></i>UI / UX Design</span><span><i></i>Wireframing</span><span><i></i>Social Media Design</span><span><i></i>Motion Graphics</span><span><i></i>Dashboard Design</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">01 — About</div><h2 class="section-title">Four years of design, still chasing the right pixel.</h2></div>
+      <p class="section-note">Based in Pune — working across branding, UI/UX and video for product teams and growing brands.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I'm a creative graphic and UI/UX designer with a strong pull toward visual storytelling — the kind of work that has to look right on a feed, hold up on a screen, and still print clean.</p>
+        <p>My practice spans logo systems and brand identity, product wireframes and interfaces, dashboards, social content, and the motion editing that ties it all together — reels, promos and campaign videos.</p>
+        <p>Right now I'm leading creative and UI/UX at Brand Aura, handling five to six client accounts end-to-end, from first concept to final delivery.</p>
+      </div>
+
+      <div class="about-facts reveal">
+        <div class="fact"><div class="num" data-count="4">0</div><div class="plus">+</div><div class="label">Years experience</div></div>
+        <div class="fact"><div class="num" data-count="4">0</div><div class="plus"></div><div class="label">Studios &amp; companies</div></div>
+        <div class="fact"><div class="num" data-count="8">0</div><div class="plus"></div><div class="label">Core tools</div></div>
+        <div class="fact"><div class="num" data-count="6">0</div><div class="plus"></div><div class="label">Design disciplines</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">02 — Services</div><h2 class="section-title">Six disciplines, one design brain.</h2></div>
+      <p class="section-note">From a logo sketch to a shipped interface.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card"><div class="glow"></div><div class="idx">01</div><h3>Branding &amp; Visual Identity</h3><p>Logos, colour systems and identity guidelines built to hold up across every touchpoint.</p></div>
+      <div class="service-card"><div class="glow"></div><div class="idx">02</div><h3>UI / UX Design</h3><p>Wireframes, dashboards and interfaces designed around how people actually use them.</p></div>
+      <div class="service-card"><div class="glow"></div><div class="idx">03</div><h3>Social Media Design</h3><p>Post series, launch creatives and campaign content tuned for Instagram and Facebook.</p></div>
+      <div class="service-card"><div class="glow"></div><div class="idx">04</div><h3>Video Editing &amp; Motion</h3><p>Reels, promos and campaign edits in Premiere Pro, After Effects and CapCut.</p></div>
+      <div class="service-card"><div class="glow"></div><div class="idx">05</div><h3>Brochure &amp; Print Design</h3><p>Trifolds, business cards and print collateral built on a clean, confident grid.</p></div>
+      <div class="service-card"><div class="glow"></div><div class="idx">06</div><h3>Mobile App Design</h3><p>End-to-end app flows — categories, checkout, reviews — designed for fast task completion.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">03 — Process</div><h2 class="section-title">Same five steps, brand or product.</h2></div>
+      <p class="section-note">Structure first, style second, motion last.</p>
+    </div>
+    <div class="process-list reveal">
+      <div class="process-row"><div class="pnum">01</div><h4>Discover</h4><p>Brief, audience and competitors — down to one clear problem statement.</p></div>
+      <div class="process-row"><div class="pnum">02</div><h4>Wireframe</h4><p>Structure before style: layout, user flow and rough concepts on paper first.</p></div>
+      <div class="process-row"><div class="pnum">03</div><h4>Design</h4><p>The visual system — type, colour, UI components or brand elements, built out in full.</p></div>
+      <div class="process-row"><div class="pnum">04</div><h4>Motion &amp; Prototype</h4><p>Interactions, transitions or an edited cut, ready for a client to react to.</p></div>
+      <div class="process-row"><div class="pnum">05</div><h4>Deliver</h4><p>Dev-ready files, export-ready video, or a brand guideline — handed off clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS (3D tilt bento) -->
+<section id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">04 — Selected Work</div><h2 class="section-title">Tilt, hover, click — the work talks back.</h2></div>
+      <p class="section-note">Click any piece for a closer look.</p>
+    </div>
+
+    <div class="bento reveal">
+      <div class="pcard tilt c-a" data-modal="m1"><div class="imgwrap"><img src="images/branding-lifecare.jpg" alt="Lifecare Homoeopathic branding"></div><div class="shine"></div><div class="overlay"><div class="cat">Branding &amp; Identity</div><h3>Lifecare Homoeopathic</h3><p>Full identity system for a homeopathic clinic — monogram, signage, stationery and packaging.</p></div></div>
+
+      <div class="pcard tilt c-b" data-modal="m2"><div class="imgwrap"><img src="images/mobile-app-pet.jpg" alt="Pet care mobile app UI"></div><div class="shine"></div><div class="overlay"><div class="cat">Mobile App / UI-UX</div><h3>Pet Care App</h3><p>Five-screen flow — categories, top services, reviews and checkout — built for fast task completion.</p></div></div>
+
+      <div class="pcard tilt c-c" data-modal="m3"><div class="imgwrap"><img src="images/webpage-ui.jpg" alt="Web design UI mockups"></div><div class="shine"></div><div class="overlay"><div class="cat">Web Design / UI</div><h3>Product Landing Pages</h3><p>A streaming dashboard, a VR site, a watch storefront and an onboarding screen — four distinct visual languages.</p></div></div>
+
+      <div class="pcard tilt c-d" data-modal="m4"><div class="imgwrap"><img src="images/brochure-supermarket.jpg" alt="Supermarket trifold brochure"></div><div class="shine"></div><div class="overlay"><div class="cat">Brochure &amp; Print</div><h3>Supermarket Trifold</h3><p>Dense pricing information on a clean grid, with appetite-driving product photography.</p></div></div>
+
+      <div class="pcard tilt c-e" data-modal="m5"><div class="imgwrap"><img src="images/social-mockup.jpg" alt="Restaurant social media kit"></div><div class="shine"></div><div class="overlay"><div class="cat">Social Media</div><h3>Akshay Pure Veg — Social Kit</h3><p>Menu-led Instagram creatives — coffee, thali and stay promotions — tuned for scroll-stopping contrast.</p></div></div>
+
+      <div class="pcard tilt c-f" data-modal="m6"><div class="imgwrap"><img src="images/social-grid.jpg" alt="Campaign and awareness social posts"></div><div class="shine"></div><div class="overlay"><div class="cat">Social Media</div><h3>Campaign &amp; Awareness Posts</h3><p>A mixed content calendar — launches, awareness days and festival posts — for skincare, real estate and F&amp;B clients.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HORIZONTAL PINNED TOOLS RAIL -->
+<section id="tools">
+  <div class="pin-wrap" id="pinWrap">
+    <div class="pin-head container">
+      <div class="eyebrow">05 — Tools</div>
+      <h2 class="section-title">The kit, end to end.</h2>
+    </div>
+    <div class="pin-track" id="pinTrack">
+      <div class="tool-slide"><div class="tool-badge" style="background:#31A8FF;">Ps</div><h4>Photoshop</h4><p>Compositing, retouching and every static creative that ships.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#0ACF83;">Fg</div><h4>Figma</h4><p>Wireframes, UI components and hand-off — where interfaces get real.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#FF9A00;">Ai</div><h4>Illustrator</h4><p>Vector logos, icon sets and identity marks built to scale infinitely.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#FF61F6;">Xd</div><h4>Adobe XD</h4><p>Fast prototyping for flows before a single pixel is polished.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#9999FF;">Pr</div><h4>Premiere Pro</h4><p>Reels, promos and campaign edits, cut for retention.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#9999FF;">Ae</div><h4>After Effects</h4><p>Motion graphics and the small details that make an edit feel finished.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#00C4CC;">Cc</div><h4>Canva</h4><p>Quick-turn social creative when speed matters more than depth.</p></div>
+      <div class="tool-slide"><div class="tool-badge" style="background:#000000; border:1px solid var(--line);">Cp</div><h4>CapCut</h4><p>Mobile-first edits for short-form and social-native video.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" style="padding-top:0;">
+  <div class="container">
+    <div class="impact-strip reveal">
+      <div class="impact-item"><div class="num">4+</div><div class="label">Years experience</div></div>
+      <div class="impact-item"><div class="num">4</div><div class="label">Companies &amp; studios</div></div>
+      <div class="impact-item"><div class="num">6</div><div class="label">Client accounts, live</div></div>
+      <div class="impact-item"><div class="num">8</div><div class="label">Tools mastered</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">06 — Experience</div><h2 class="section-title">Four studios, one growing practice.</h2></div>
+      <p class="section-note">BSc, First Class — completed 2022.</p>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-year">Mar 2026 — Present</div>
+        <h3>Brand Aura</h3>
+        <div class="role">Senior Graphics Designer &amp; UI/UX + Video Editor</div>
+        <ul>
+          <li>Handling 5–6 clients with complete creative and branding support</li>
+          <li>Managing video editing, reels and promotional marketing videos</li>
+          <li>Designing logos, brand identities and social media creatives</li>
+          <li>Creating UI/UX designs, wireframes and modern web interfaces</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">May 2025 — Nov 2025</div>
+        <h3>Everex Infotech Pvt. Ltd.</h3>
+        <div class="role">Senior Graphics Designer &amp; UI/UX Designer</div>
+        <ul>
+          <li>Led branding, graphic design and UI/UX projects</li>
+          <li>Designed social media creatives, web banners, UI components and brand assets</li>
+          <li>Improved brand consistency through unified design systems</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">May 2024 — May 2025</div>
+        <h3>Aigutech Technologies Pvt. Ltd.</h3>
+        <div class="role">Graphics Designer &amp; UI/UX Designer</div>
+        <ul>
+          <li>Designed logos, branding materials and social creatives for digital campaigns</li>
+          <li>Worked on UI/UX for Asset Radar and IP Sniffer web applications</li>
+          <li>Created user-friendly dashboards, wireframes and modern interface layouts</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Jun 2022 — May 2024</div>
+        <h3>Imagin Studio</h3>
+        <div class="role">Graphics Designer &amp; UI/UX Designer</div>
+        <ul>
+          <li>Created engaging branding, social media creatives and digital marketing assets</li>
+          <li>Enhanced workflow efficiency and optimised design models</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">07 — Skills</div><h2 class="section-title">What the four years built.</h2></div>
+      <p class="section-note">Certified: Master Course in Graphics &amp; UI/UX Designing.</p>
+    </div>
+    <div class="skill-cloud reveal">
+      <span class="skill-tag">Branding &amp; Logo Design</span>
+      <span class="skill-tag">Visual Identity</span>
+      <span class="skill-tag">UI / UX Design</span>
+      <span class="skill-tag">Wireframing</span>
+      <span class="skill-tag">Social Media Design</span>
+      <span class="skill-tag">Marketing Creatives</span>
+      <span class="skill-tag">Video Editing</span>
+      <span class="skill-tag">Motion Graphics</span>
+      <span class="skill-tag">Print &amp; Digital Media</span>
+      <span class="skill-tag">Creative Concept Development</span>
+      <span class="skill-tag">Typography &amp; Layout</span>
+      <span class="skill-tag">Team Leadership</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-wrap reveal">
+      <div class="eyebrow" style="justify-content:center;position:relative;z-index:2;">08 — Contact</div>
+      <h2 class="contact-title">Got a brief?<br>Let's build it.</h2>
+      <p class="contact-sub">Open for freelance and full-time work — branding, UI/UX, social media or motion. Based in Pune, working with teams everywhere.</p>
+      <div class="contact-actions">
+        <div class="magnetic"><a href="mailto:sanketshinde1720@gmail.com" class="btn">Email Me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a></div>
+        <div class="magnetic"><a href="tel:+919657727181" class="btn ghost">Call</a></div>
+      </div>
+      <div class="contact-details">
+        <div><div class="lbl">EMAIL</div><div class="val">sanketshinde1720@gmail.com</div></div>
+        <div><div class="lbl">PHONE</div><div class="val">+91 96577 27181</div></div>
+        <div><div class="lbl">LOCATION</div><div class="val">Pune, Maharashtra</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-row">
+    <p>© <span id="year"></span> Sanket Shinde — Sanket Graphics. All designs shown are original client work.</p>
+    <div class="footer-links">
+      <a href="mailto:sanketshinde1720@gmail.com">Email</a>
+      <a href="tel:+919657727181">Phone</a>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal-close" id="modalClose">✕</div>
+  <div class="modal-card" id="modalCard"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
