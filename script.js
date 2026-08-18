@@ -145,21 +145,50 @@ document.querySelectorAll('.pcard.tilt').forEach(card=>{
   });
 });
 
-/* ================= SIGNATURE EFFECT 4: PINNED HORIZONTAL TOOLS RAIL ================= */
+/* ================= SIGNATURE EFFECT 4: PINNED HORIZONTAL TOOLS RAIL =================
+   Desktop (>=900px): .pin-stage is pinned via plain CSS `position:sticky`, and the
+   wrapper's height is calculated in JS to *exactly* match the horizontal distance the
+   track needs to travel — no guessed vh value, so there's no leftover dead scroll space.
+   Mobile (<900px): the pin/scrub is skipped entirely; CSS switches the track to a native
+   swipeable, scroll-snap row (see style.css), which is the right pattern for touch. */
 (function(){
   const track = document.getElementById('pinTrack');
   const wrap = document.getElementById('pinWrap');
   if(!track || !wrap) return;
-  function getScrollAmount(){
-    const trackWidth = track.scrollWidth;
-    return -(trackWidth - window.innerWidth + 100);
+
+  let st = null;
+
+  function teardown(){
+    if(st){ st.kill(); st = null; }
+    gsap.set(track, {x:0, clearProps:'transform'});
+    wrap.style.height = '';
   }
-  let tween = gsap.to(track, {
-    x: getScrollAmount, ease:'none',
-    scrollTrigger:{
-      trigger: wrap, start:'top top', end:()=>'+='+(wrap.offsetHeight - window.innerHeight),
-      scrub:0.6, pin:true, invalidateOnRefresh:true
+
+  function setup(){
+    if(window.innerWidth < 900){
+      teardown();
+      return;
     }
+    if(st) st.kill();
+    const scrollDistance = Math.max(0, track.scrollWidth - window.innerWidth + 100);
+    wrap.style.height = (window.innerHeight + scrollDistance) + 'px';
+    gsap.set(track, {x:0});
+    st = ScrollTrigger.create({
+      trigger: wrap,
+      start:'top top',
+      end:()=> '+='+scrollDistance,
+      scrub:0.6,
+      invalidateOnRefresh:true,
+      onUpdate: self => gsap.set(track, {x: -scrollDistance * self.progress})
+    });
+  }
+
+  window.addEventListener('load', ()=>{ setup(); ScrollTrigger.refresh(); });
+
+  let resizeTimer;
+  window.addEventListener('resize', ()=>{
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(()=>{ setup(); ScrollTrigger.refresh(); }, 200);
   });
 })();
 
